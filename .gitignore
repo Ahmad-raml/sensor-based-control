@@ -1,0 +1,16 @@
+# Ignore everything by default
+*
+
+# Let git look inside folders so the rules below can match files in them
+!*/
+
+# Only track Python source and PNG images
+!*.py
+!*.png
+
+# Keep the README and this file tracked
+!README.md
+!.gitignore
+
+# Never track Python bytecode caches
+__pycache__/
